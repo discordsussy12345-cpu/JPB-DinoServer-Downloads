@@ -1,17 +1,19 @@
-# DinoServer v1.1.19 — Windows instructions
+# DinoServer — Windows instructions
 
 This guide is for running the server on a **Windows computer** and playing JPB on an Android phone or emulator. The Windows download includes the Python runtime; you do not install Python or Termux for this package. Cache files and the game are separate downloads.
 
-**Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for this release's folder layout and update source; an older video may show different buttons or folders.
+**Current public Windows release** · [DinoServer 1.20.2 Beta](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/tag/v1.20.2). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
 
-## 1. How to install DinoServer 1.1.19
+**Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for the current release. The video shows an older layout.
+
+## 1. How to install DinoServer on Windows
 
 ### 1.1 Choose the correct download
 
-1. Open [DinoServer downloads](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Downloads/releases/latest).
+1. Open [Latest Windows release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
 2. Expand **Assets** if the files are hidden.
-3. Download **DinoServer-Windows-v1.1.19.zip**. This is the complete portable Windows application.
-4. Do not choose **Source code (zip)**, **Source code (tar.gz)**, the Linux source ZIP, or **DinoServer-Update-v1.1.19.zip** for a first installation. The update ZIP is for the updater, not a standalone installation.
+3. Download **DinoServer-Windows-v1.20.2-FULL-FRESH-INSTALL.zip** for a fresh installation.
+4. Choose the full Windows package from **Assets**. The launcher handles the **DinoServer-Update** ZIP and its checksum. GitHub’s generated **Source code** archives are for developers.
 5. Wait until the download finishes. A browser file ending in `.crdownload` or `.part` is incomplete.
 6. Allow several GB of free disk space for the cache download, extracted cache, and backups. You need internet for downloading these files; local play still needs a working connection between the game device and server computer.
 
@@ -19,8 +21,8 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 
 1. If replacing an older server, close JPB, press **Stop server** in the old launcher, and close the launcher. Closing its window alone does not stop a running server. Keep the old folder intact until your saves work in the new one.
 2. In File Explorer, open **Downloads** and find the completed Windows ZIP.
-3. Right-click it and choose **Extract All…**. Choose a new folder you can find again, for example `C:\Games\JPB-1.1.19`. Click **Extract**.
-4. Open the extracted **DinoServer** folder. You should see **DinoServer.exe**, **server**, and **docs** beside each other.
+3. Right-click it and choose **Extract All…**. Choose a writable folder such as `C:\Games\JPB` or `D:\JPB`. Avoid **Program Files** because DinoServer writes cache and save files beside the app. Click **Extract**.
+4. Open the extracted **DinoServer** folder. You should see **DinoServer.exe** beside the **server** folder.
 5. Run the EXE from that extracted folder. Do not run inside the ZIP, move only the EXE onto your desktop, or merge this download into the old folder.
 6. For a desktop shortcut, right-click the EXE and create a shortcut. Move the shortcut, not the EXE.
 7. If Windows flags the download, check that it came from the release linked above. Do not disable antivirus globally. An incomplete or quarantined file must be resolved before continuing.
@@ -34,10 +36,10 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 2. In DinoServer, open **Cache Delivery**.
 3. Click **Download & Install Android Cache**. It downloads from [JPB-Android-Cache](https://github.com/discordsussy12345-cpu/JPB-Android-Cache), checks the archive and individual files, and installs them into `DinoServer\server\cache_android`.
 4. Keep the application open and the computer awake. Downloading is only the first stage; wait for verification and installation to finish too.
-5. If the download is interrupted, use the download button again to resume. A checksum error means the cache has not been accepted; replace the damaged download rather than starting the game with it.
+5. Use **Download & Install Android Cache** again to resume an interrupted download. The game APK below needs **cache-v2-native-popups**. For cache errors, see section 1.6.
 6. If you already downloaded the cache ZIP, use the manual ZIP option on this page and select that archive. Do not select the Windows application ZIP.
 7. If copying an already extracted cache manually, put the actual cache files directly inside `server\cache_android`. Avoid `cache_android\cache_android\...` and extra ZIP wrapper folders. The ZIP import is easier because it validates the files.
-8. Return to **Overview** and select **Android / Emulator**. The included Android cache is not an iOS cache. iOS requires its own assets and setup.
+8. Return to **Overview** and select **Android / Emulator**. The Android cache is downloaded separately. iOS uses its own assets and setup.
 
 ### 1.4 Set the computer address and connect the game
 
@@ -46,7 +48,7 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 3. If needed, open **Settings**, enable **Detect IP automatically**, or enter your computer's current LAN IPv4 address under **IP address**. Leave **Manifest port** at **9943**, then click **Save settings**.
 4. Use **Open LAN ports** in Settings if Windows Firewall blocks the device. Approve the Windows administrator prompt for this operation. Keep Windows Firewall enabled. DinoServer uses TCP **80**, **9943**, and **9933** for the normal Android connection.
 5. On the Android device/emulator, open your installed **JPB HOSTS EDITOR**. Enter the **computer's LAN IP** and enable its VPN routing. Accept Android's VPN connection prompt if requested. Only one Android VPN can normally be active at a time.
-6. Use a JPB APK with its original Ludia domains for this routing setup. An APK hard-coded to a different IP can ignore domain-based routing; use a matching build or have it restored to original domains. Updating DinoServer does not replace your game APK.
+6. Install the separate [JPB Windows cache-v2 game APK](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.0/JPB-1.20.0-Beta-WINDOWS-CACHE-V2.apk) (build 270). The DinoServer Mobile localhost game build expects a server inside Android. Keep your existing JPB app data when updating the game APK.
 7. **Do not enter `127.0.0.1` when the server runs on Windows.** Inside a phone or emulator it means that Android device itself. It is appropriate only when the server also runs inside that same Android environment.
 8. If using another hosts tool instead, follow the launcher's Android connection guide. Its game hosts are `jp-4-9-0-pag.ludia.net` and `jp-4-9-0-pap.ludia.net`. Do not add unrelated CDN redirects from old instructions.
 9. Press **Start server** in Overview. Wait for the status to become **Online**. If it reports an error, read it before launching the game.
@@ -58,16 +60,20 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 - To play again: open DinoServer, check Android / Emulator and the IP, press **Start server**, enable the Android routing app, then open JPB.
 - To stop: allow the game to finish saving, close JPB, then press **Stop server**. Keep **Restart** for an intentional restart; do not use it while a save or cache import is underway.
 - If your computer's IP changes, update the Android routing app and DinoServer's IP setting. Restart the server so its cache manifest uses the current address.
-- This download checks [JPB-DinoServer-Updates](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). Future releases must have a higher version to be offered.
-- Existing 1.0.19 installations already using our update feed can update to 1.1.19 in the launcher. If your old package checks a different repository, install this full Windows package once and migrate using section 2.
-- The updater preserves personal saves and configuration. Still keep a separate backup before applying any update. An update ZIP must never contain somebody else's saves, recovery database, device links, or running-session locks.
+- For an in-place update, back up the DinoServer folder, close JPB and stop the server. Click **Check for updates** in the launcher and follow the prompts. The launcher checks the [Windows update feed](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
+- The updater preserves local Guest saves, device links, settings and installed cache. **1.20.2 fixes a fresh Guest login disconnect** and works with the existing cache-v2 APK. You can keep a working cache.
+- If an old **Shareable Test** installation has updates disabled, see the one-file updater repair on the [1.20.0 release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/tag/v1.20.0). If your build cannot use this feed, install the full package in a new folder and follow section 2.
+- If you are migrating from a cloud-enabled build, download your park using that build before moving to this public Guest-only edition.
 
 ### 1.6 If something does not work
 
 | What you see | What to check |
 |---|---|
 | EXE will not open | Extract the complete Windows ZIP; ensure `server` remains beside the EXE. Check for an incomplete download or quarantined file. |
-| Cache download fails | Check internet and free space; keep the PC awake and retry. Wait for verification as well as download. |
+| Cache download fails | Check internet and free space. Keep the PC awake and retry, then wait for verification and installation. |
+| Cache checksum mismatch | Close JPB and stop DinoServer. In **Cache Delivery**, select **Clear downloaded cache ZIP**, then **Download & Install Android Cache**. This clears the downloaded archive and resume data. |
+| Installed cache is damaged | Close JPB and stop DinoServer. In **Cache Delivery**, choose **Reset installed cache & downloads** if clearing the download and trying again failed. Confirm, then download and verify again. The reset preserves saves and settings. |
+| A brand-new Guest park disconnects | Update Windows DinoServer to **1.20.2** or later, then retry **Play as Guest**. If it still fails, use the status check below and keep the latest login log. |
 | Status page cannot be reached from Android | Start the server deliberately, verify the LAN IP, same-network access, firewall, and whether another program owns the ports. Use **Diagnostics** and **Logs**. |
 | Status works but JPB fails | Check original-domain versus IP-patched APK, the Android routing app, Android / Emulator profile, and server log messages. |
 | `[GUEST-RECOVERY]` at login | Follow section 2.4; a changed device ID needs linking to its existing park. |
@@ -101,19 +107,9 @@ Try **LDPlayer Settings > Network > Network Bridging**. Enable it, install the b
 
 ### 1.8 Add Indominus to the surface offer rotation
 
-The updated [offer_rotation.json](offer_rotation.json) adds **Indominus** to the surface add-on candidate pool. It follows the existing scheduled rotation; it is not guaranteed to be the currently featured offer. An already selected offer can remain until the next scheduled rotation.
+The [manual rotation configuration](offer_rotation.json) was published for Windows **1.1.19**. Keep the rotation configuration supplied with your current release.
 
-This is a **manual configuration update for Windows 1.1.19**, not a new EXE or automatic updater release. Existing release ZIPs are unchanged, and the updater preserves personal configuration.
-
-1. Close JPB, stop DinoServer and close the launcher.
-2. Back up `DinoServer/server/config/offer_rotation.json`.
-3. If you use the standard configuration, open the linked JSON, use GitHub's **Download raw file** button and replace that configuration file with the downloaded JSON. Ensure the filename is exactly `offer_rotation.json`, not `.json.txt`.
-4. If you customized your rotation, keep your settings and append `"Indominus"` once to the `surface_addon_dinos` array instead. Keep valid JSON commas and quotes. Do not replace your custom configuration wholesale.
-5. Start DinoServer and reconnect JPB. Indominus is now eligible for the surface rotation; do not delete rotation state to force it to appear.
-
-This changes offer eligibility only. It does not repair guest saves, XP stalls or battle timers. These Windows file instructions do not apply to an Android controller's private app storage.
-
-## 2. Import an old guest save in 1.1.19
+## 2. Import an old guest save
 
 > **MUST PLAY GAME ONCE FIRST TO GET DEVICE/SAVE ID.**
 
@@ -123,7 +119,7 @@ Open **Guest Saves** in the left sidebar, directly below **Cache Delivery**. It 
 
 1. Allow the game to finish saving, close JPB, stop the old server and close its launcher.
 2. Copy the entire old server folder to a separate dated backup. Keep your original folder intact.
-3. Set up the new extracted 1.1.19 server, cache and connection using section 1. Keep the new EXE and server scripts supplied with this release.
+3. Set up the newly extracted server, cache and connection using section 1. Keep the new EXE and server scripts supplied with this release.
 
 A guest save is normally a D-….json file in the old guest_saves folder. Older layouts may keep that folder at the installation root; the compact layout uses server/guest_saves. Cache files and the game APK do not contain your server park.
 
@@ -165,9 +161,3 @@ Check whose device request you are approving on a multi-player server. Keep sess
 2. Visit each previously unlocked park: Surface, Aquatic and Glacier.
 3. Make a small normal change, allow it to save, close JPB and reconnect. Confirm the change persists.
 4. Keep the old folder and backups. If the wrong park was selected or progress is missing, stop and retain both copies before attempting recovery.
-
-## 3. Version numbering and known investigation
-
-Maintenance releases follow **1.1.19 → 1.2.19 → 1.3.19** and onward. **1.20.0** is reserved for future popup/promotional work.
-
-Reports of XP bars dropping to zero and players stalling at levels such as 19 or 60 are still under investigation. **1.1.19 does not claim to fix those reports.**
