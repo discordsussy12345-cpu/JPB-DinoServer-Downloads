@@ -2,7 +2,7 @@
 
 This guide is for running the server on a **Windows computer** and playing JPB on an Android phone or emulator. The Windows download includes the Python runtime; you do not install Python or Termux for this package. Cache files and the game are separate downloads.
 
-**Current public Windows release** · [DinoServer 1.20.2 Beta](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/tag/v1.20.2). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
+**Current public Windows release** · [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
 
 **Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for the current release. The video shows an older layout.
 
@@ -12,7 +12,7 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 
 1. Open [Latest Windows release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
 2. Expand **Assets** if the files are hidden.
-3. Download **DinoServer-Windows-v1.20.2-FULL-FRESH-INSTALL.zip** for a fresh installation.
+3. Download the Windows ZIP marked **FULL-FRESH-INSTALL** for a fresh installation.
 4. Choose the full Windows package from **Assets**. The launcher handles the **DinoServer-Update** ZIP and its checksum. GitHub’s generated **Source code** archives are for developers.
 5. Wait until the download finishes. A browser file ending in `.crdownload` or `.part` is incomplete.
 6. Allow several GB of free disk space for the cache download, extracted cache, and backups. You need internet for downloading these files; local play still needs a working connection between the game device and server computer.
@@ -60,7 +60,7 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 - To play again: open DinoServer, check Android / Emulator and the IP, press **Start server**, enable the Android routing app, then open JPB.
 - To stop: allow the game to finish saving, close JPB, then press **Stop server**. Keep **Restart** for an intentional restart; do not use it while a save or cache import is underway.
 - If your computer's IP changes, update the Android routing app and DinoServer's IP setting. Restart the server so its cache manifest uses the current address.
-- For an in-place update, back up the DinoServer folder, close JPB and stop the server. Click **Check for updates** in the launcher and follow the prompts. The launcher checks the [Windows update feed](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
+- For an in-place update, back up the DinoServer folder, close JPB and stop the server. Open DinoServer to check for and install available updates at startup. If you are on a release older than **1.20.3**, use **Check for updates** in the launcher once. The launcher checks the [Windows update feed](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
 - The updater preserves local Guest saves, device links, settings and installed cache. **1.20.2 fixes a fresh Guest login disconnect** and works with the existing cache-v2 APK. You can keep a working cache.
 - If an old **Shareable Test** installation has updates disabled, see the one-file updater repair on the [1.20.0 release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/tag/v1.20.0). If your build cannot use this feed, install the full package in a new folder and follow section 2.
 - If you are migrating from a cloud-enabled build, download your park using that build before moving to this public Guest-only edition.
