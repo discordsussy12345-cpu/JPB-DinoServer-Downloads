@@ -4,7 +4,7 @@
 
 **Emulator or phone stuck connecting?** Follow the new [Windows Firewall and LDPlayer troubleshooting steps](WINDOWS-INSTRUCTIONS.md#17-status-page-keeps-loading-windows-firewall-and-ldplayer), including inbound TCP ports **80, 9943 and 9933** and a browser status check.
 
-[Download DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Downloads/releases/tag/v1.1.19)
+[Download DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest)
 
 - **Windows 1.1.19:** download `DinoServer-Windows-v1.1.19.zip`, then follow [Windows installation and guest-save import](WINDOWS-INSTRUCTIONS.md).
 - **Guest Saves:** a dedicated sidebar tab below Cache Delivery. Import an old folder or JSON using the current device/save ID. **MUST PLAY GAME ONCE FIRST TO GET DEVICE/SAVE ID.** Close JPB and stop the server before importing.
