@@ -2,11 +2,13 @@
 
 This guide is for running the server on a **Windows computer** and playing JPB on an Android phone or emulator. The Windows download includes the Python runtime; you do not install Python or Termux for this package. Cache files and the game are separate downloads.
 
-**Current public Windows release (1.20.7)** · [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
+**Current public Windows release (1.20.8)** · [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
 
 **Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for the current release. The video shows an older layout.
 
 ## 1. How to install DinoServer on Windows
+
+**If 1.20.7 crashes with PIL _imaging**, close DinoServer. Copy only DinoServer.exe from the [1.20.8 full ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.8/DinoServer-Windows-v1.20.8-FULL-FRESH-INSTALL.zip) over your 1.20.7 executable. Keep your server folder. Relaunch and let the automatic update finish.
 
 ### 1.1 Choose the correct download
 
