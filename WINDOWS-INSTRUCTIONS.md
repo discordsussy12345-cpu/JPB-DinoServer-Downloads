@@ -8,7 +8,7 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 
 ## 1. How to install DinoServer on Windows
 
-**If DinoServer crashes with PIL _imaging before it can update**, download the [1.20.9 full ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.9/DinoServer-Windows-v1.20.9-FULL-FRESH-INSTALL.zip). Close DinoServer and extract the full ZIP into a new folder. Copy DinoServer.exe into your existing DinoServer folder. From the new server/launcher folder, copy app.py, basic_ui.py and desktop_ui.py into your existing server/launcher folder. Replace matching files and reopen DinoServer to finish updating. Keep your settings, saves and cache. Basic mode keeps server controls and cache installation available if image support fails.
+**If DinoServer crashes with PIL _imaging on 1.20.7 or 1.20.8**, close DinoServer and [download the startup repair ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/windows-startup-repair-1209/DinoServer-Windows-Startup-Repair.zip). Extract directly into the folder containing DinoServer.exe and the server folder. Replace matching files, then open DinoServer to finish updating. Keep your saves and cache.
 
 ### 1.1 Choose the correct download
 
