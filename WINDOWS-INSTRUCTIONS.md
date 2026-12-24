@@ -2,9 +2,9 @@
 
 This guide is for running the server on a **Windows computer** and playing JPB on an Android phone or emulator. The Windows download includes the Python runtime; you do not install Python or Termux for this package. Cache files and the game are separate downloads.
 
-**Current public Windows release (1.20.10)** Â· [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
+**Current public Windows release (1.20.11)** Â· [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
 
-The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC each day from December 24 through 26. They end on December 27 at 00:00 UTC. Reopen JPB after the update. You can keep your existing game APK and cache.
+The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC on December 24 and 25. They end on December 26 at 00:00 UTC. Reopen JPB after the update. You can keep your existing game APK and cache.
 
 **Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for the current release. The video shows an older layout.
 
@@ -16,7 +16,7 @@ The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC e
 
 1. Open [Latest Windows release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
 2. Expand **Assets** if the files are hidden.
-3. [Download the full Windows 1.20.10 ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.10/DinoServer-Windows-v1.20.10-FULL-FRESH-INSTALL.zip) for a fresh installation.
+3. [Download the full Windows 1.20.11 ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.11/DinoServer-Windows-v1.20.11-FULL-FRESH-INSTALL.zip) for a fresh installation.
 4. Choose the full Windows package from **Assets**. The launcher handles the **DinoServer-Update** ZIP and its checksum. GitHubâ€™s generated **Source code** archives are for developers.
 5. Wait until the download finishes. A browser file ending in `.crdownload` or `.part` is incomplete.
 6. Allow several GB of free disk space for the cache download, extracted cache, and backups. You need internet for downloading these files; local play still needs a working connection between the game device and server computer.
