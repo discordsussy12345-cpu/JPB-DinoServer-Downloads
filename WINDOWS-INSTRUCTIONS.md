@@ -1,8 +1,10 @@
-# DinoServer — Windows instructions
+# DinoServer â€” Windows instructions
 
 This guide is for running the server on a **Windows computer** and playing JPB on an Android phone or emulator. The Windows download includes the Python runtime; you do not install Python or Termux for this package. Cache files and the game are separate downloads.
 
-**Current public Windows release (1.20.9)** · [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
+**Current public Windows release (1.20.10)** Â· [Latest DinoServer for Windows](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest). The public build uses local Guest saves and has no Facebook/Park ID sign-in, cloud saves or ads. GitHub updates and cache downloads are available. The DinoServer Mobile APK has its own release feed.
+
+The 90% offers for Tyrannosaurus, Hybodus and Kaprosuchus refresh at 00:00 UTC each day from December 24 through 26. They end on December 27 at 00:00 UTC. Reopen JPB after the update. You can keep your existing game APK and cache.
 
 **Installation video:** [Watch the supplied installation video, starting at 1:18](https://www.youtube.com/watch?v=RTyVlTEICQQ&t=78s). Use the written steps below for the current release. The video shows an older layout.
 
@@ -14,8 +16,8 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 
 1. Open [Latest Windows release](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/latest).
 2. Expand **Assets** if the files are hidden.
-3. Download the Windows ZIP marked **FULL-FRESH-INSTALL** for a fresh installation.
-4. Choose the full Windows package from **Assets**. The launcher handles the **DinoServer-Update** ZIP and its checksum. GitHub’s generated **Source code** archives are for developers.
+3. [Download the full Windows 1.20.10 ZIP](https://github.com/discordsussy12345-cpu/JPB-DinoServer-Updates/releases/download/v1.20.10/DinoServer-Windows-v1.20.10-FULL-FRESH-INSTALL.zip) for a fresh installation.
+4. Choose the full Windows package from **Assets**. The launcher handles the **DinoServer-Update** ZIP and its checksum. GitHubâ€™s generated **Source code** archives are for developers.
 5. Wait until the download finishes. A browser file ending in `.crdownload` or `.part` is incomplete.
 6. Allow several GB of free disk space for the cache download, extracted cache, and backups. You need internet for downloading these files; local play still needs a working connection between the game device and server computer.
 
@@ -23,7 +25,7 @@ This guide is for running the server on a **Windows computer** and playing JPB o
 
 1. If replacing an older server, close JPB, press **Stop server** in the old launcher, and close the launcher. Closing its window alone does not stop a running server. Keep the old folder intact until your saves work in the new one.
 2. In File Explorer, open **Downloads** and find the completed Windows ZIP.
-3. Right-click it and choose **Extract All…**. Choose a writable folder such as `C:\Games\JPB` or `D:\JPB`. Avoid **Program Files** because DinoServer writes cache and save files beside the app. Click **Extract**.
+3. Right-click it and choose **Extract Allâ€¦**. Choose a writable folder such as `C:\Games\JPB` or `D:\JPB`. Avoid **Program Files** because DinoServer writes cache and save files beside the app. Click **Extract**.
 4. Open the extracted **DinoServer** folder. You should see **DinoServer.exe** beside the **server** folder.
 5. Run the EXE from that extracted folder. Do not run inside the ZIP, move only the EXE onto your desktop, or merge this download into the old folder.
 6. For a desktop shortcut, right-click the EXE and create a shortcut. Move the shortcut, not the EXE.
@@ -127,7 +129,7 @@ Open **Guest Saves** in the left sidebar, directly below **Cache Delivery**. It 
 2. Copy the entire old server folder to a separate dated backup. Keep your original folder intact.
 3. Set up the newly extracted server, cache and connection using section 1. Keep the new EXE and server scripts supplied with this release.
 
-A guest save is normally a D-….json file in the old guest_saves folder. Older layouts may keep that folder at the installation root; the compact layout uses server/guest_saves. Cache files and the game APK do not contain your server park.
+A guest save is normally a D-â€¦.json file in the old guest_saves folder. Older layouts may keep that folder at the installation root; the compact layout uses server/guest_saves. Cache files and the game APK do not contain your server park.
 
 **Already updated in place and your existing park loads correctly?** You do not need to import it again. The updater preserves your saves and configuration. Import is for bringing progress from another folder or save file.
 
@@ -157,7 +159,7 @@ The selected old save supplies the progress, wallet and claim history, including
 Open **Guest Saves > Restore existing park / changed device ID** after trying guest login once.
 
 - **The correct old park is already in this server:** select the current device and that existing park, then use **Restore selected park**. Retry guest login. No import or new park is needed.
-- **You are deliberately importing a park from another folder:** select the waiting device and approve **Create new park instead**, enter that new park once, close JPB and stop the server, then use the guided import in sections 2.2–2.3. The selected new park is the destination that will be replaced.
+- **You are deliberately importing a park from another folder:** select the waiting device and approve **Create new park instead**, enter that new park once, close JPB and stop the server, then use the guided import in sections 2.2â€“2.3. The selected new park is the destination that will be replaced.
 
 Check whose device request you are approving on a multi-player server. Keep session databases and ownership protections intact. If the save is still in use, close other copies of the game and stop duplicate server instances before retrying.
 
